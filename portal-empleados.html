@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Empleados - UCIS Colombia</title>
+    <meta name="description" content="Portal exclusivo para empleados de UCIS Colombia. Acceso a sistemas internos, capacitaciones y recursos del personal.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Barra Superior Simplificada -->
+    <div class="top-bar employee-top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <span class="employee-welcome">👨‍💼 Portal Empleados UCIS</span>
+                <a href="index.html" class="back-to-site">← Volver al sitio principal</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navegación Principal -->
+    <nav class="main-nav" id="mainNav">
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;">
+                        <h2>UCIS</h2>
+                        <span>Portal Empleados</span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="#sistemas" class="nav-link">Sistemas</a></li>
+                    <li><a href="#capacitacion" class="nav-link">Capacitación</a></li>
+                    <li><a href="#recursos" class="nav-link">Recursos</a></li>
+                    <li><a href="#comunicados" class="nav-link">Comunicados</a></li>
+                </ul>
+
+                <div class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section Empleados -->
+    <section id="inicio" class="employee-hero">
+        <div class="container">
+            <div class="employee-hero-content">
+                <h1>Bienvenido al Portal de Empleados</h1>
+                <p class="hero-subtitle">Acceso a herramientas, recursos y información exclusiva para el equipo UCIS</p>
+                
+                <div class="login-prompt">
+                    <div class="login-info">
+                        <h3>Acceso a Sistemas Internos</h3>
+                        <p>Ingresa con tus credenciales corporativas para acceder a todas las herramientas</p>
+                        
+                        <div class="login-buttons">
+                            <button class="btn btn-primary" onclick="showLoginModal()">Iniciar Sesión</button>
+                            <a href="#sistemas" class="btn btn-outline">Ver Sistemas Disponibles</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Módulo: Acceso Rápido -->
+    <section class="quick-access">
+        <div class="container">
+            <h2>Acceso Rápido</h2>
+            
+            <div class="access-grid">
+                <a href="#sistemas" class="access-card employee">
+                    <div class="access-icon">💻</div>
+                    <h3>Sistemas Internos</h3>
+                    <p>Acceso a todas las plataformas corporativas</p>
+                </a>
+                
+                <a href="#capacitacion" class="access-card employee">
+                    <div class="access-icon">🎓</div>
+                    <h3>Plataforma de Cursos</h3>
+                    <p>Capacitación continua y desarrollo profesional</p>
+                </a>
+                
+                <a href="#recursos" class="access-card employee">
+                    <div class="access-icon">📚</div>
+                    <h3>Recursos Humanos</h3>
+                    <p>Documentos, formatos y información laboral</p>
+                </a>
+                
+                <a href="#comunicados" class="access-card employee">
+                    <div class="access-icon">📢</div>
+                    <h3>Comunicados Internos</h3>
+                    <p>Últimas noticias y anuncios importantes</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Módulo: Sistemas Internos -->
+    <section id="sistemas" class="systems-section">
+        <div class="container">
+            <h2>💻 Sistemas y Plataformas Internas</h2>
+            
+            <div class="systems-grid">
+                <div class="system-card">
+                    <div class="system-icon">🏥</div>
+                    <h3>Historia Clínica Electrónica</h3>
+                    <p>Sistema de registro y gestión de historias clínicas de pacientes</p>
+                    <div class="system-access">
+                        <span class="access-status available">Disponible 24/7</span>
+                        <button class="btn-system" onclick="accessSystem('hce')">Acceder</button>
+                    </div>
+                </div>
+                
+                <div class="system-card">
+                    <div class="system-icon">📊</div>
+                    <h3>Mesa de Ayuda TI</h3>
+                    <p>Soporte técnico y reporte de incidencias tecnológicas</p>
+                    <div class="system-access">
+                        <span class="access-status available">Soporte activo</span>
+                        <button class="btn-system" onclick="accessSystem('helpdesk')">Acceder</button>
+                    </div>
+                </div>
+                
+                <div class="system-card">
+                    <div class="system-icon">📋</div>
+                    <h3>Gestión de Turnos</h3>
+                    <p>Plataforma para programación y gestión de horarios</p>
+                    <div class="system-access">
+                        <span class="access-status available">Acceso restringido</span>
+                        <button class="btn-system" onclick="accessSystem('shifts')">Acceder</button>
+                    </div>
+                </div>
+                
+                <div class="system-card">
+                    <div class="system-icon">💊</div>
+                    <h3>Sistema Farmacia</h3>
+                    <p>Gestión de medicamentos e inventario farmacéutico</p>
+                    <div class="system-access">
+                        <span class="access-status available">Área específica</span>
+                        <button class="btn-system" onclick="accessSystem('pharmacy')">Acceder</button>
+                    </div>
+                </div>
+                
+                <div class="system-card">
+                    <div class="system-icon">🔬</div>
+                    <h3>Laboratorio Clínico</h3>
+                    <p>Gestión de muestras y resultados de laboratorio</p>
+                    <div class="system-access">
+                        <span class="access-status available">Área específica</span>
+                        <button class="btn-system" onclick="accessSystem('lab')">Acceder</button>
+                    </div>
+                </div>
+                
+                <div class="system-card">
+                    <div class="system-icon">📈</div>
+                    <h3>Indicadores de Calidad</h3>
+                    <p>Plataforma de monitoreo de indicadores asistenciales</p>
+                    <div class="system-access">
+                        <span class="access-status available">Acceso gerencial</span>
+                        <button class="btn-system" onclick="accessSystem('quality')">Acceder</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Módulo: Capacitación -->
+    <section id="capacitacion" class="training-section">
+        <div class="container">
+            <h2>🎓 Plataforma de Capacitación</h2>
+            
+            <div class="training-content">
+                <div class="training-info">
+                    <h3>Cursos y Desarrollo Profesional</h3>
+                    <p>Accede a nuestra plataforma de educación continua con cursos especializados para el personal de salud.</p>
+                    
+                    <div class="training-stats">
+                        <div class="training-stat">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Cursos Disponibles</div>
+                        </div>
+                        <div class="training-stat">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Empleados Capacitados</div>
+                        </div>
+                        <div class="training-stat">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">Satisfacción</div>
+                        </div>
+                    </div>
+                    
+                    <div class="training-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">⏱️</div>
+                            <span>Cursos auto-gestionados</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">📱</span>
+                            <span>Acceso móvil</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🏆</span>
+                            <span>Certificaciones</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="training-platform">
+                    <div class="platform-card">
+                        <h4>Cursos Destacados</h4>
+                        <div class="course-list">
+                            <div class="course-item">
+                                <h5>Ventilación Mecánica Avanzada</h5>
+                                <p>Actualización en modos ventilatorios y cuidados del paciente crítico</p>
+                                <span class="course-duration">8 horas</span>
+                            </div>
+                            
+                            <div class="course-item">
+                                <h5>Seguridad del Paciente en UCI</h5>
+                                <p>Protocolos y mejores prácticas para prevenir eventos adversos</p>
+                                <span class="course-duration">6 horas</span>
+                            </div>
+                            
+                            <div class="course-item">
+                                <h5>Manejo de Medicamentos de Alto Riesgo</h5>
+                                <p>Procedimientos seguros en administración de medicamentos críticos</p>
+                                <span class="course-duration">4 horas</span>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-primary" onclick="accessTraining()">Acceder a la Plataforma</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Módulo: Recursos Humanos -->
+    <section id="recursos" class="hr-section">
+        <div class="container">
+            <h2>📚 Recursos Humanos</h2>
+            
+            <div class="hr-grid">
+                <div class="hr-category">
+                    <h3>Documentación Laboral</h3>
+                    <div class="hr-documents">
+                        <a href="#" class="hr-doc">
+                            <span class="doc-icon">📄</span>
+                            <span class="doc-name">Manual de Convivencia</span>
+                            <span class="doc-download">Descargar</span>
+                        </a>
+                        
+                        <a href="#" class="hr-doc">
+                            <span class="doc-icon">📋</span>
+                            <span class="doc-name">Reglamento Interno</span>
+                            <span class="doc-download">Descargar</span>
+                        </a>
+                        
+                        <a href="#" class="hr-doc">
+                            <span class="doc-icon">💼</span>
+                            <span class="doc-name">Descripción de Cargos</span>
+                            <span class="doc-download">Descargar</span>
+                        </a>
+                        
+                        <a href="#" class="hr-doc">
+                            <span class="doc-icon">📊</span>
+                            <span class="doc-name">Informe de Evaluación</span>
+                            <span class="doc-download">Descargar</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hr-category">
+                    <h3>Beneficios Laborales</h3>
+                    <div class="benefits-list">
+                        <div class="benefit-item">
+                            <span class="benefit-icon">🏥</span>
+                            <span class="benefit-name">Plan de Salud</span>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <span class="benefit-icon">💰</span>
+                            <span class="benefit-name">Fondo de Pensiones</span>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <span class="benefit-icon">🎓</span>
+                            <span class="benefit-name">Capacitación Continua</span>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <span class="benefit-icon">🏖️</span>
+                            <span class="benefit-name">Vacaciones Remuneradas</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hr-contact">
+                        <h4>Contacto RRHH</h4>
+                        <p>📧 rrhh@uciscolombia.com</p>
+                        <p>📞 Ext. 2001</p>
+                    </div>
+                </div>
+                
+                <div class="hr-category">
+                    <h3>Formatos y Solicitudes</h3>
+                    <div class="forms-list">
+                        <a href="#" class="form-item">
+                            <span class="form-icon">📝</span>
+                            <span class="form-name">Solicitud de Vacaciones</span>
+                        </a>
+                        
+                        <a href="#" class="form-item">
+                            <span class="form-icon">🏥</span>
+                            <span class="form-name">Certificado Laboral</span>
+                        </a>
+                        
+                        <a href="#" class="form-item">
+                            <span class="form-icon">📋</span>
+                            <span class="form-name">Actualización de Datos</span>
+                        </a>
+                        
+                        <a href="#" class="form-item">
+                            <span class="form-icon">💳</span>
+                            <span class="form-name">Solicitud de Permisos</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Módulo: Comunicados -->
+    <section id="comunicados" class="announcements-section">
+        <div class="container">
+            <h2>📢 Comunicados Internos</h2>
+            
+            <div class="announcements-grid">
+                <div class="announcement-card urgent">
+                    <div class="announcement-header">
+                        <span class="announcement-badge">Urgente</span>
+                        <span class="announcement-date">15 Ene 2024</span>
+                    </div>
+                    <h3>Actualización del Sistema de Historia Clínica</h3>
+                    <p>Este fin de semana se realizará mantenimiento programado del sistema de historia clínica electrónica. El sistema estará fuera de servicio desde el sábado 20 de enero a las 20:00 hasta el domingo 21 a las 06:00.</p>
+                    <div class="announcement-actions">
+                        <a href="#" class="btn-link">Ver detalles completos</a>
+                    </div>
+                </div>
+                
+                <div class="announcement-card">
+                    <div class="announcement-header">
+                        <span class="announcement-badge">General</span>
+                        <span class="announcement-date">12 Ene 2024</span>
+                    </div>
+                    <h3>Jornada de Vacunación para Empleados</h3>
+                    <p>Invitamos a todos los empleados a participar en la jornada de vacunación contra influenza que se realizará el próximo viernes 19 de enero en el auditorio principal.</p>
+                    <div class="announcement-actions">
+                        <a href="#" class="btn-link">Inscribirse</a>
+                    </div>
+                </div>
+                
+                <div class="announcement-card">
+                    <div class="announcement-header">
+                        <span class="announcement-badge">Capacitación</span>
+                        <span class="announcement-date">10 Ene 2024</span>
+                    </div>
+                    <h3>Nuevos Cursos Disponibles en la Plataforma</h3>
+                    <p>Hemos agregado 5 nuevos cursos especializados en cuidados intensivos. Accede a la plataforma para revisar el catálogo completo y matricularte.</p>
+                    <div class="announcement-actions">
+                        <a href="#capacitacion" class="btn-link">Ver cursos</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="announcements-archive">
+                <a href="#" class="btn btn-outline">Ver todos los comunicados</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Módulo: Contacto Interno -->
+    <section class="internal-contact">
+        <div class="container">
+            <h2>📞 Soporte y Contacto Interno</h2>
+            
+            <div class="support-grid">
+                <div class="support-card">
+                    <div class="support-icon">🛠️</div>
+                    <h3>Soporte Técnico</h3>
+                    <p>Problemas con sistemas, hardware o software</p>
+                    <div class="support-contact">
+                        <p>📞 Ext. 3001</p>
+                        <p>📧 soporte@uciscolombia.com</p>
+                    </div>
+                </div>
+                
+                <div class="support-card">
+                    <div class="support-icon">👥</div>
+                    <h3>Recursos Humanos</h3>
+                    <p>Consultas laborales, beneficios y documentación</p>
+                    <div class="support-contact">
+                        <p>📞 Ext. 2001</p>
+                        <p>📧 rrhh@uciscolombia.com</p>
+                    </div>
+                </div>
+                
+                <div class="support-card">
+                    <div class="support-icon">🏥</div>
+                    <h3>Seguridad y Salud en el Trabajo</h3>
+                    <p>Reporte de incidentes y consultas de SST</p>
+                    <div class="support-contact">
+                        <p>📞 Ext. 4001</p>
+                        <p>📧 sst@uciscolombia.com</p>
+                    </div>
+                </div>
+                
+                <div class="support-card">
+                    <div class="support-icon">📊</div>
+                    <h3>Calidad y Auditoría</h3>
+                    <p>Sugerencias y reportes de calidad</p>
+                    <div class="support-contact">
+                        <p>📞 Ext. 5001</p>
+                        <p>📧 calidad@uciscolombia.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Empleados -->
+    <footer class="employee-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>UCIS Colombia - Portal Empleados</h3>
+                    <p>Plataforma exclusiva para el equipo de trabajo de Unidades de Cuidado Intensivo</p>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="index.html">Sitio Principal</a>
+                    <a href="#">Políticas de Uso</a>
+                    <a href="#">Soporte Técnico</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 UCIS Colombia. Uso exclusivo para empleados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Login -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Iniciar Sesión</h3>
+                <span class="close-modal" onclick="closeLoginModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form class="login-form">
+                    <div class="form-group">
+                        <label for="employee-email">Correo Corporativo</label>
+                        <input type="email" id="employee-email" placeholder="usuario@uciscolombia.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="employee-password">Contraseña</label>
+                        <input type="password" id="employee-password" placeholder="Ingresa tu contraseña">
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="checkbox">
+                            <input type="checkbox"> Recordar sesión
+                        </label>
+                        <a href="#" class="forgot-password">¿Olvidaste tu contraseña?</a>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary full-width">Ingresar</button>
+                </form>
+                
+                <div class="login-help">
+                    <p>¿Problemas para acceder? Contacta a <strong>soporte@uciscolombia.com</strong></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/smooth-scroll.js"></script>
+    <script src="js/menu-mobile.js"></script>
+    <script src="js/employee-portal.js"></script>
+</body>
+</html>

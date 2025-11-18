@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Médico - UCIS Colombia</title>
+    <meta name="description" content="Artículos especializados sobre cuidados intensivos, avances médicos, recomendaciones para pacientes y familiares. Información actualizada del equipo UCIS.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Barra Superior -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <a href="portal-empleados.html" class="employee-portal">👨‍💼 Portal Empleados</a>
+                <span class="emergency-phone">🚑 Urgencias: <strong>01-8000-123456</strong></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navegación Principal -->
+    <nav class="main-nav" id="mainNav">
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;">
+                        <h2>UCIS</h2>
+                        <span>Unidades de Cuidado Intensivo</span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="servicios.html" class="nav-link">Servicios</a></li>
+                    <li><a href="quienes-somos.html" class="nav-link">Quiénes Somos</a></li>
+                    <li><a href="guia-pacientes.html" class="nav-link">Guía Pacientes</a></li>
+                    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                    <li><a href="contactenos.html" class="nav-link">Contáctenos</a></li>
+                </ul>
+
+                <div class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section Blog -->
+    <section class="blog-hero">
+        <div class="container">
+            <div class="blog-hero-content">
+                <h1>Blog Médico UCIS</h1>
+                <p class="hero-subtitle">Información especializada sobre cuidados intensivos, avances médicos y recomendaciones para pacientes y familiares</p>
+                <div class="blog-search">
+                    <input type="text" placeholder="Buscar artículos..." class="search-input">
+                    <button class="search-btn">🔍</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categorías -->
+    <section class="blog-categories">
+        <div class="container">
+            <div class="categories-nav">
+                <button class="category-btn active" data-category="all">Todos</button>
+                <button class="category-btn" data-category="cuidados-intensivos">Cuidados Intensivos</button>
+                <button class="category-btn" data-category="tecnologia">Tecnología Médica</button>
+                <button class="category-btn" data-category="familiares">Para Familiares</button>
+                <button class="category-btn" data-category="investigacion">Investigación</button>
+                <button class="category-btn" data-category="prevencion">Prevención</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artículos Destacados -->
+    <section class="featured-articles">
+        <div class="container">
+            <h2 class="section-title">Artículos Destacados</h2>
+            <div class="featured-grid">
+                <article class="featured-article primary">
+                    <div class="article-image"></div>
+                    <div class="article-content">
+                        <span class="article-category">Cuidados Intensivos</span>
+                        <h3><a href="blog/importancia-visita-familiar.html">La importancia de la visita familiar en la recuperación de pacientes UCI</a></h3>
+                        <p class="article-excerpt">Cómo el acompañamiento emocional y el apoyo familiar influyen positivamente en la evolución de pacientes en cuidados intensivos.</p>
+                        <div class="article-meta">
+                            <span class="author">Por Dr. Carlos Rodríguez</span>
+                            <span class="date">15 Enero, 2024</span>
+                            <span class="read-time">5 min lectura</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <div class="featured-secondary">
+                    <article class="featured-article secondary">
+                        <div class="article-image"></div>
+                        <div class="article-content">
+                            <span class="article-category">Tecnología Médica</span>
+                            <h3><a href="blog/avances-monitorizacion.html">Avances en monitorización continua: Mejorando la seguridad del paciente</a></h3>
+                            <div class="article-meta">
+                                <span class="date">10 Enero, 2024</span>
+                                <span class="read-time">4 min lectura</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="featured-article secondary">
+                        <div class="article-image"></div>
+                        <div class="article-content">
+                            <span class="article-category">Para Familiares</span>
+                            <h3><a href="blog/como-apoyar-paciente.html">Cómo apoyar a un ser querido durante su estadía en UCI</a></h3>
+                            <div class="article-meta">
+                                <span class="date">5 Enero, 2024</span>
+                                <span class="read-time">6 min lectura</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Todos los Artículos -->
+    <section class="all-articles">
+        <div class="container">
+            <div class="articles-header">
+                <h2>Todos los Artículos</h2>
+                <div class="sort-options">
+                    <select class="sort-select">
+                        <option value="newest">Más recientes primero</option>
+                        <option value="oldest">Más antiguos primero</option>
+                        <option value="popular">Más populares</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="articles-grid">
+                <article class="article-card" data-category="tecnologia">
+                    <div class="article-image"></div>
+                    <div class="article-content">
+                        <span class="article-category">Tecnología Médica</span>
+                        <h3><a href="blog/ventilacion-mecanica.html">Ventilación mecánica avanzada: Nuevos modos protectores del pulmón</a></h3>
+                        <p class="article-excerpt">Exploramos las últimas innovaciones en ventilación mecánica que protegen el tejido pulmonar y mejoran los resultados.</p>
+                        <div class="article-meta">
+                            <span class="author">Por Dra. Ana Martínez</span>
+                            <span class="date">28 Diciembre, 2023</span>
+                            <span class="read-time">7 min lectura</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="article-card" data-category="cuidados-intensivos">
+                    <div class="article-image"></div>
+                    <div class="article-content">
+                        <span class="article-category">Cuidados Intensivos</span>
+                        <h3><a href="blog/manejo-dolor-uci.html">Manejo del dolor en pacientes de UCI: Protocolos y mejores prácticas</a></h3>
+                        <p class="article-excerpt">Estrategias efectivas para el control del dolor en pacientes críticos y su impacto en la recuperación.</p>
+                        <div class="article-meta">
+                            <span class="author">Por Dr. Javier López</span>
+                            <span class="date">20 Diciembre, 2023</span>
+                            <span class="read-time">5 min lectura</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="article-card" data-category="prevencion">
+                    <div class="article-image"></div>
+                    <div class="article-content">
+                        <span class="article-category">Prevención</span>
+                        <h3><a href="blog/sepsis-deteccion-temprana.html">Sepsis: Claves para la detección temprana y tratamiento oportuno</a></h3>
+                        <p class="article-excerpt">Reconocer los signos de sepsis a tiempo puede salvar vidas. Conoce los protocolos de actuación.</p>
+                        <div class="article-meta">
+                            <span class="author">Por Dr. Roberto Mendoza</span>
+                            <span class="date">15 Diciembre, 2023</span>
+                            <span class="read-time">8 min lectura</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="article-card" data-category="familiares">
+                    <div class="article-image"></div>
+                    <div class="article-content">
+                        <span class="article-category">Para Familiares</span>
+                        <h3><a href="blog/sindrome-post-uci.html">Síndrome post-UCI: Qué esperar después del alta</a></h3>
+                        <p class="article-excerpt">Guía completa para familiares sobre el proceso de recuperación después de la unidad de cuidados intensivos.</p>
+                        <div class="article-meta">
+                            <span class="author">Por Psic. Laura González</span>
+                            <span class="date">10 Diciembre, 2023</span>
+                            <span class="read-time">6 min lectura</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="article-card" data-category="investigacion">
+                    <div class="article-image"></div>
+                    <div class="article-content">
+                        <span class="article-category">Investigación</span>
+                        <h3><a href="blog/terapias-regenerativas.html">Terapias regenerativas en medicina crítica: Futuro prometedor</a></h3>
+                        <p class="article-excerpt">Avances en medicina regenerativa y su potencial aplicación en el tratamiento de pacientes críticos.</p>
+                        <div class="article-meta">
+                            <span class="author">Por Dra. Carolina Rojas</span>
+                            <span class="date">5 Diciembre, 2023</span>
+                            <span class="read-time">9 min lectura</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="article-card" data-category="cuidados-intensivos">
+                    <div class="article-image"></div>
+                    <div class="article-content">
+                        <span class="article-category">Cuidados Intensivos</span>
+                        <h3><a href="blog/nutricion-paciente-critico.html">Nutrición en el paciente crítico: Más que alimentación</a></h3>
+                        <p class="article-excerpt">La importancia de la nutrición especializada en la recuperación de pacientes en estado crítico.</p>
+                        <div class="article-meta">
+                            <span class="author">Por Nut. Miguel Ángel Díaz</span>
+                            <span class="date">1 Diciembre, 2023</span>
+                            <span class="read-time">5 min lectura</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            
+            <!-- Paginación -->
+            <div class="pagination">
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <span class="page-ellipsis">...</span>
+                <button class="page-btn">Siguiente →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Mantente Informado</h2>
+                    <p>Suscríbete a nuestro newsletter y recibe artículos especializados, novedades médicas y recomendaciones directamente en tu correo.</p>
+                </div>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Tu correo electrónico" class="newsletter-input">
+                    <button class="btn btn-primary">Suscribirse</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>UCIS Colombia</h3>
+                        <p>Cuidados Intensivos Especializados</p>
+                    </div>
+                    <p class="footer-description">
+                        Información médica especializada y actualizada sobre cuidados intensivos.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Categorías del Blog</h4>
+                    <ul class="footer-links">
+                        <li><a href="blog.html?category=cuidados-intensivos">Cuidados Intensivos</a></li>
+                        <li><a href="blog.html?category=tecnologia">Tecnología Médica</a></li>
+                        <li><a href="blog.html?category=familiares">Para Familiares</a></li>
+                        <li><a href="blog.html?category=investigacion">Investigación</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul class="footer-contact">
+                        <li>🚑 Urgencias: 01-8000-123456</li>
+                        <li>📧 blog@uciscolombia.com</li>
+                        <li>📍 Bogotá, Colombia</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="guia-pacientes.html">Guía Pacientes</a></li>
+                        <li><a href="contactenos.html">Contáctenos</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 UCIS Colombia. Todos los derechos reservados.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/smooth-scroll.js"></script>
+    <script src="js/menu-mobile.js"></script>
+    <script src="js/blog-filter.js"></script>
+</body>
+</html>
